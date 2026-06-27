@@ -1,0 +1,243 @@
+<style>
+        *{
+            padding:0;
+            margin:0;
+            box-sizing:border-box;
+        }
+      .logo
+      {
+        color:white;
+        
+      }
+     nav a{
+         text-decoration: none;
+         color:white;
+      }
+      header
+      {
+        background-color:rgb(195, 68, 195);
+        position:sticky;  
+        top:0px;
+        z-index: 1000;
+      }
+      nav{
+          max-width:1200px;
+          margin:auto;
+          padding:20px;
+          display:flex;
+          justify-content:space-between;
+          align-items: center;
+      }
+      nav ul{
+           display: flex;
+           gap:40px;
+           list-style: none;
+      }
+      #home,#about,#project,#skills
+      {
+        scroll-margin-top:110px;
+      }
+      #home
+      {
+        min-height: 95vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap:40px;
+        background-color: white;
+        padding:60px;
+      }
+      .home-text{flex:1;}
+      .home-text h1{
+        font-size: 3rem;
+        margin:10px 0;
+      }
+      .home-text h3{
+           color:rgb(161, 63, 161);
+           margin-bottom: 10px ;
+      }
+      .home-img{flex:1;}
+      .home-img img{
+        height:280px;
+        width:280px;
+        border-radius: 50%;
+        object-fit: cover;
+      }
+      .btn{
+            height:40px;
+            width:90px;
+            background-color: rgb(186, 69, 186);
+            color: white;
+            border-radius: 10px;
+            margin-top: 10px;
+            text-align: center;
+            padding:7px;
+            cursor:pointer;
+      }
+      #about
+      {
+        min-height: 70vh;
+
+      }
+      .about
+      {
+        display: flex;
+      }
+      #about,#skills h1{
+        text-align: center;
+      }
+     .cards
+     {
+
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      padding-top: 50px;
+     
+     }
+      .card
+      {
+        height:70px;
+        width:100px;
+        background-color:lightsalmon;
+        border-radius: 10px;
+        padding:20px;
+        align-items: center;
+        color:white;
+
+      }
+      .l-card
+      {
+        height:70px;
+        width:170px;
+        background-color:lightsalmon;
+        border-radius: 10px;
+        padding:20px;
+        align-items: center;
+        color:white;
+      }
+  
+  #skills h1{
+     align-items: center;
+     color:white;
+     font-size: 2rem;
+     margin-bottom: 30px;
+  }
+  .about-content
+  {
+    padding: 50px;
+  }
+  #skills
+  {
+    min-height: 70vh;
+    background-color:plum ;
+    padding: 60px;
+  }
+  .skills
+  {
+   display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap:20px;
+    margin:10px;
+  
+    
+  }
+  .skill-header
+  {
+    display: flex;
+    justify-content:space-between;
+    margin-bottom:8px;
+  }
+  .bar{
+    height: 10px;
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  .progress{
+    height: 100%;
+    background:rgb(63, 116, 63);
+  }
+  .html{width:95%;}
+  .css{width:90%;}
+  .js{width:80%;}
+  .react{width:70%;}
+  .git{width:75%;}
+
+#project
+{
+  min-height: 70vh;
+}
+#project h1
+{
+  text-align:center;
+  color:rgb(186, 63, 186) 
+}
+.project-grid
+{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  justify-content: space-between;  
+}
+.project-card
+{
+  height: 340px;
+  width:220px;
+  border-radius: 10px;
+  overflow: hidden;
+ 
+  margin:40px;
+  background-color:rgb(136, 217, 217);
+  box-shadow:  0 10px 5px gray;
+  transition:all 0.3s;
+}
+.project-card:hover{
+  transform: scale(1.03);
+}
+nav a:hover{
+  color:yellow;
+}
+
+
+img{
+  height:200px;
+  width:100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+.project-content
+{
+  height: 100px;
+  width:200px;
+  padding: 30px;
+}
+footer
+{
+  height: 50px;
+  width:100%;
+  background-color: #333333;
+  text-align: center;
+  padding:20px;
+  color:white;
+
+}
+@media (max-width:700px){
+  nav{
+    flex-direction: column;
+    gap:15px;
+  }
+  #home
+  {
+    flex-direction: column;
+    text-align: center;
+  }
+  .class
+  {
+    flex-direction: column;
+    text-align: center;
+  }
+
+}
+      
+
+   
